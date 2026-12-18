@@ -1,25 +1,33 @@
 # Philippe Gaudet
 
-**Product Builder IA, à Lyon.** Vous avez un métier et un besoin précis : en
-quelques jours, je construis de quoi le tester, avant d'investir pour de bon.
+**Product Builder IA, à Lyon.** Je transforme un besoin métier en prototype à
+tester, grâce à l'IA. On essaie, on apprend, puis on décide s'il faut aller
+plus loin.
 
-J'écris ce que l'outil doit faire, l'IA construit, et je vérifie chaque étape :
-tout est relu, testé et documenté avant la mise en ligne.
+Mon parcours part du terrain : vingt ans dans les métiers de l'image,
+conducteur de bus à la RATP, puis 12 sites WordPress livrés avec
+WebInsighters. Depuis juillet 2025, je suis conducteur-receveur chez Keolis
+Bus Lyon.
 
-**Trois expertises, un même réflexe**
-- des applications métier, construites avec l'IA, du besoin à la mise en ligne ;
-- des sites WordPress, créés, repris ou audités ;
-- vingt ans de photographie, pour l'image et la mise en page.
+**Mes projets personnels**
+- **EN LIGNE**, mon application métier du bus : un jeu et un quiz pour former
+  les conducteurs de bus. En test, ni commandé ni déployé par Keolis.
+- **NeverBuyArt**, mon application métier de la photo : une galerie d'art en
+  ligne, avec des tirages d'art en édition limitée. En développement.
+- **PHILIPPE OS**, mon organisation personnelle : noter mes idées et organiser
+  mon travail. Une première version existe, la version mobile est à faire.
+- **Audit de site** : un outil qui dit si un site est en bon état, avec un
+  score sur 100 en six catégories. En développement.
 
-**Trois applications**
-- **EN LIGNE** : plateforme de formation des conducteurs de bus, née d'un jeu de
-  cartes et de mon métier de conducteur.
-- **NeverBuyArt** : galerie curatoriale en ligne, œuvres d'artistes en tirages
-  fine art, édition limitée, sélectionnées et certifiées (en cours de finition).
-- **PHILIPPE OS** : un assistant qui trie mes idées au jour le jour.
+Ma méthode : je conçois, je cadre, je teste et je décide. Les agents IA
+m'assistent et écrivent le code.
 
-Mes dépôts sont privés : projets de clients et produits en cours. Les
-démonstrations sont sur mon site.
+Je prépare par la VAE le titre Product builder no code (niveau 6,
+OpenClassrooms).
 
-[philippegaudet.com](https://philippegaudet.com) ·
+Mes outils : Claude Code et Codex pour développer avec l'IA, Supabase pour
+les données, GitHub pour garder chaque version, et Vercel.
+
+Mes dépôts sont privés.
+
 [LinkedIn](https://www.linkedin.com/in/philippe-gaudet/)
