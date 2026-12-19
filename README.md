@@ -30,4 +30,4 @@ les données, GitHub pour garder chaque version, et Vercel.
 
 Mes dépôts sont privés.
 
-[LinkedIn](https://www.linkedin.com/in/philippe-gaudet/)
+[Mon site](https://philippegaudet.com) · [LinkedIn](https://www.linkedin.com/in/philippe-gaudet/)
